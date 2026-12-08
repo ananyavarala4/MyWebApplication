@@ -24,6 +24,12 @@ The project helped me understand how to organize multiple web pages, manage proj
 | `gallery.html` | Gallery section |
 | `contact.html` | Contact section |
 
+
+##  Live Demo
+
+Check out the deployed website here:
+https://ananyavarala4.github.io/MyWebApplication/
+
 ##  Git Concepts Practiced
 
 This project also helped me gain practical experience with Git and GitHub.
